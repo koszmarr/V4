@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brukarstwo • Budowlanka • Usługi Minikoparką</title>
+  <meta name="description" content="Profesjonalne usługi brukarskie, budowlane i prace ziemne minikoparką. Szybko, solidnie, z gwarancją." />
+  <link rel="preload" as="image" href="assets/img/banner.jpg">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧱</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="#home" aria-label="Strona główna">Brukarze<span class="dot">.</span>PRO</a>
+      <button class="nav-toggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+      <ul class="nav-list">
+        <li><a href="#home">Strona główna</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="banner" role="img" aria-label="Kostka brukowa i minikoparka">
+      <div class="banner-overlay">
+        <h1>Brukarskie, Budowlane, Minikoparka</h1>
+        <p>Podjazdy • Ścieżki ogrodowe • Niwelacja terenu • Wykopy</p>
+        <a class="btn primary" href="#kontakt">Bezpłatna wycena</a>
+        <a class="btn ghost" href="#galeria">Zobacz realizacje</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="container grid features">
+      <article class="card">
+        <h3>Brukarstwo</h3>
+        <p>Układanie kostki brukowej, obrzeża, krawężniki, palisady. Dokładność na każdym etapie — od podbudowy po fugowanie.</p>
+      </article>
+      <article class="card">
+        <h3>Budowlanka</h3>
+        <p>Małe prace budowlane i remontowe: fundamenty, wylewki, ogrodzenia, drenaże oraz odwodnienia.</p>
+      </article>
+      <article class="card">
+        <h3>Usługi minikoparką</h3>
+        <p>Wykopy pod instalacje, niwelacja i przygotowanie terenu, rozładunki. Dojazd na trudny teren.</p>
+      </article>
+    </section>
+
+    <section id="galeria" class="section-alt">
+      <div class="container">
+        <h2>Galeria</h2>
+        <p>Wybrane ujęcia z naszych realizacji.</p>
+        <div class="gallery">
+          <figure><img src="assets/img/banner.jpg" alt="Kostka brukowa i minikoparka"><figcaption>Podjazd z kostki</figcaption></figure>
+          <figure><img src="assets/img/banner.jpg" alt="Prace ziemne minikoparką"><figcaption>Prace ziemne</figcaption></figure>
+          <figure><img src="assets/img/banner.jpg" alt="Budowa obrzeży i krawężników"><figcaption>Obrzeża i krawężniki</figcaption></figure>
+          <figure><img src="assets/img/banner.jpg" alt="Niwelacja terenu"><figcaption>Niwelacja terenu</figcaption></figure>
+          <figure><img src="assets/img/banner.jpg" alt="Ścieżka ogrodowa z kostki"><figcaption>Ścieżka ogrodowa</figcaption></figure>
+          <figure><img src="assets/img/banner.jpg" alt="Plac z kostki brukowej"><figcaption>Plac z kostki</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="cennik" class="container">
+      <h2>Cennik</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Układanie kostki</h3>
+          <p class="price">od <strong>120 zł/m²</strong></p>
+          <ul>
+            <li>Podbudowa i zagęszczenie</li>
+            <li>Docinki i fugowanie</li>
+            <li>Gwarancja 24 miesiące</li>
+          </ul>
+          <a class="btn primary" href="#kontakt">Zapytaj</a>
+        </div>
+        <div class="price-card">
+          <h3>Minikoparka</h3>
+          <p class="price">od <strong>140 zł/h</strong></p>
+          <ul>
+            <li>Łyżki 30/60/skarpowa</li>
+            <li>Operator z doświadczeniem</li>
+            <li>Dojazd wg strefy</li>
+          </ul>
+          <a class="btn primary" href="#kontakt">Zarezerwuj</a>
+        </div>
+        <div class="price-card">
+          <h3>Prace budowlane</h3>
+          <p class="price">wycena indywidualna</p>
+          <ul>
+            <li>Fundamenty, ogrodzenia</li>
+            <li>Drenaż, odwodnienia</li>
+            <li>Naprawy i poprawki</li>
+          </ul>
+          <a class="btn primary" href="#kontakt">Wycena</a>
+        </div>
+      </div>
+      <p class="note">Ceny orientacyjne. Ostateczna wycena po bezpłatnej wizji lokalnej.</p>
+    </section>
+
+    <section id="kontakt" class="section-alt">
+      <div class="container contact">
+        <div>
+          <h2>Kontakt</h2>
+          <p>Zadzwoń lub napisz — odpowiemy tego samego dnia.</p>
+          <ul class="contact-list">
+            <li>☎ <a href="tel:+48999999999">+48 999 999 999</a></li>
+            <li>✉ <a href="mailto:biuro@brukarze.pro">biuro@brukarze.pro</a></li>
+            <li>📍 Działamy w Twojej okolicy</li>
+          </ul>
+        </div>
+        <form class="contact-form" onsubmit="event.preventDefault(); handleSubmit(this);">
+          <label>Imię
+            <input required name="name" placeholder="Twoje imię"/>
+          </label>
+          <label>E-mail
+            <input required type="email" name="email" placeholder="adres@domena.pl"/>
+          </label>
+          <label>Wiadomość
+            <textarea required name="message" rows="4" placeholder="Opisz, w czym możemy pomóc"></textarea>
+          </label>
+          <button class="btn primary" type="submit">Wyślij</button>
+          <p class="form-ok" hidden>Dziękujemy! Odezwiemy się wkrótce.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Brukarze.PRO — brukarskie, budowlane i usługi minikoparką</p>
+      <a href="#home">Do góry ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
